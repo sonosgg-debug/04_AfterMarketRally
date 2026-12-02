@@ -33,7 +33,7 @@ FAVICON_PATH = os.path.join(os.path.dirname(__file__), "favicon.png")
 favicon = FAVICON_PATH if os.path.exists(FAVICON_PATH) else None
 
 st.set_page_config(
-    page_title="한국 증시 애프터마켓 급변 종목 스크리너",
+    page_title="한국 증시 애프터마켓 급등주 분석",
     page_icon=favicon,
     layout="wide",
     initial_sidebar_state="expanded"
