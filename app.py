@@ -340,7 +340,7 @@ st.markdown(
     """
     <div style='text-align: center; padding-top: 0.5rem;'>
         <h1 style='color: #8AB4F8; font-size: 2.0rem; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em;'>
-            한국 증시 애프터마켓 급변 종목 스크리너
+            한국 증시 애프터마켓 급등주 분석
         </h1>
         <p style='color: #94a3b8; font-size: 0.95rem; margin-bottom: 14px;'>
             정규장 공식 종가(15:30) vs 애프터마켓(16:00~20:00) 체결가 및 거래량을 정밀 비교하여 내일의 주도주를 발굴합니다.
